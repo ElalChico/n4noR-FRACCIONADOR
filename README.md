@@ -1,7 +1,4 @@
 # n4noR FRACCIONADOR
-https://img.shields.io/badge/n4noR-FRACCIONADOR-blue?style=for-the-badge
-https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge
-https://img.shields.io/badge/Version-1.0.0-purple?style=for-the-badge
 
 ## Una herramienta profesional de análisis y distribución financiera con interfaz moderna y características avanzadas.
 
