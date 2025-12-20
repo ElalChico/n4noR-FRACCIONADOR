@@ -121,32 +121,8 @@ Font Awesome - Iconografía consistente
 LocalStorage API - Almacenamiento persistente
 
 
+## 🔧 Características Técnicas
 
-
-## 🏗️ Arquitectura del Proyecto
-
-
-n4noR-FRACCIONADOR/
-│
-├── QWN.html                    # Aplicación principal (todo en uno)
-│
-├── Características principales:
-│   ├── Interfaz de usuario responsiva
-│   ├── Sistema de gestión de proyectos
-│   ├── Calculadoras especializadas
-│   ├── Gráficos interactivos
-│   └── Exportación de datos
-│
-└── Funcionalidades:
-    ├── Cálculo de 12 fracciones financieras
-    ├── Almacenamiento local de proyectos
-    ├── Visualización de datos con Chart.js
-    ├── Sistema de modales personalizados
-    └── Interfaz de usuario intuitiva
-    
-
-
-🔧 Características Técnicas
 ### Almacenamiento
 Persistencia total: Tus proyectos se guardan automáticamente
 
