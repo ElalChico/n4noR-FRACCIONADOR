@@ -64,7 +64,9 @@ cd n4noR-FRACCIONADOR
 ### Abrir el archivo HTML en tu navegador
 ### (Doble clic en N4noR.html o abrir con tu navegador preferido)
 
-Opción 3: Descargar e instalar el apk.
+Opción 3: Descargar e instalar el apk hacien click aqui 
+
+https://github.com/ElalChico/n4noR-FRACCIONADOR/releases/download/apk/n4noR.apk
 
 ________________________________________________
 ##📖 Guía Rápida
