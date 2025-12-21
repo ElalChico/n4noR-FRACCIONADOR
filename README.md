@@ -66,7 +66,7 @@ Opción 3: Descargar e instalar el apk hacien click aqui
 https://github.com/ElalChico/n4noR-FRACCIONADOR/releases/download/apk/n4noR.apk
 
 ________________________________________________
-##📖 Guía Rápida
+## 📖 Guía Rápida
 1. Crear un Nuevo Proyecto
 Haz clic en "CREAR NUEVO PROYECTO"
 
