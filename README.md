@@ -1,5 +1,12 @@
 # n4noR FRACCIONADOR
 
+
+## ⬇️ Descargar
+
+- **APK (última versión, enlace estable):** https://github.com/ElalChico/n4noR-FRACCIONADOR/releases/latest/download/n4noR-latest.apk
+- **APK de la release "apk":** https://github.com/ElalChico/n4noR-FRACCIONADOR/releases/download/apk/n4noR.apk
+- **Página de releases:** https://github.com/ElalChico/n4noR-FRACCIONADOR/releases
+
 ## Una herramienta profesional de análisis y distribución financiera con interfaz moderna y características avanzadas.
 
 🚀 Características Principales
